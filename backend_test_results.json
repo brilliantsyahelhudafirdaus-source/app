@@ -1,0 +1,38 @@
+{
+  "timestamp": "2025-10-26T13:10:38.721493",
+  "total_tests": 6,
+  "passed_tests": 5,
+  "success_rate": 83.33333333333334,
+  "test_details": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "User Registration for Login Test",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Update Dietary Preferences",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Fridge Photo Analysis",
+      "success": false,
+      "details": "Status: 500, Error: Failed to analyze image: Failed to generate chat completion: litellm.BadRequestError: OpenAIException - litellm.BadRequestError: OpenAIException - You uploaded an unsupported image. Please make sure your image is valid.. Received Model Group=gpt-5\nAvailable Model Group Fallbacks=None"
+    }
+  ]
+}

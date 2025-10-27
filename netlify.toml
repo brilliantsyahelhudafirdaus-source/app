@@ -1,0 +1,13 @@
+[build]
+  # Direktori tempat Netlify harus mulai bekerja
+  base = "frontend"
+  # Direktori tempat file hasil build berada
+  publish = "build"
+  # Perintah yang dijalankan untuk membuat situs
+  command = "npm run build"
+
+# Aturan Redirects (Memperbaiki 404)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,7 @@
+MONGO_URL="mongodb://localhost:27017"
+DB_NAME="fridge_recipe_app"
+CORS_ORIGINS="*"
+EMERGENT_LLM_KEY=sk-emergent-c2f314aAe2e37F8AeA
+JWT_SECRET_KEY=your_super_secret_key_change_in_production_12345678
+JWT_ALGORITHM=HS256
+JWT_ACCESS_TOKEN_EXPIRE_MINUTES=10080
